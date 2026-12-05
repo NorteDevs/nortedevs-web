@@ -4,6 +4,23 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/nortedevs-web/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NorteDevs: sitios web, sistemas a la medida y tiendas virtuales para negocios en Colombia."
+    />
+    <meta name="theme-color" content="#0A0A0A" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme =
+            stored || (prefersDark ? 'dark' : 'light');
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,8 +28,8 @@
       rel="stylesheet"
     />
     <title>NorteDevs</title>
-    <script type="module" crossorigin src="/nortedevs-web/assets/index-CbotnoAt.js"></script>
-    <link rel="stylesheet" crossorigin href="/nortedevs-web/assets/index-BRhVnLqL.css">
+    <script type="module" crossorigin src="/nortedevs-web/assets/index-BGlwsm-f.js"></script>
+    <link rel="stylesheet" crossorigin href="/nortedevs-web/assets/index-44hT77WY.css">
   </head>
   <body>
     <div id="root"></div>
