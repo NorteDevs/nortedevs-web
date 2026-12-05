@@ -1,19 +1,32 @@
-# React + Vite
+# NorteDevs Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio de presentación de NorteDevs: desarrollo de software y soluciones digitales.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 + Vite
+- React Router
+- CSS con variables de marca (modo claro y oscuro)
 
-## React Compiler
+## Scripts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Comando | Descripción |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo |
+| `npm run build` | Compila el sitio en `dist/` y genera `404.html` |
+| `npm run preview` | Vista previa del build |
+| `npm run lint` | Revisa el código con ESLint |
+| `npm run deploy` | Publica en GitHub Pages |
 
-## Expanding the ESLint configuration
+## Licencia y derechos de autor
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# nortedevs-web
-# nortedevs-web
-# nortedevs-web
+© 2026 NorteDevs. Todos los derechos reservados.
+
+El código, el diseño, los textos y los recursos de marca están protegidos. Puedes
+ver, estudiar, hacer fork y crear obras derivadas, incluso con fines comerciales,
+siempre que des crédito visible a NorteDevs y hagas cambios sustanciales al
+contenido y a la identidad visual.
+
+No está permitido republicar este sitio tal cual ni atribuirte su autoría
+original. Consulta el archivo [LICENSE](./LICENSE), el aviso legal del sitio en
+`/aviso-legal` y las notas de terceros en [NOTICE](./NOTICE).

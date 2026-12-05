@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { siteConfig } from '../../data/siteData.js'
 
 function Footer() {
@@ -25,9 +26,17 @@ function Footer() {
           </ul>
         </div>
 
-        <p className="footer-copy">
-          © {year} {siteConfig.name}. Todos los derechos reservados.
-        </p>
+        <div className="footer-legal">
+          <p className="footer-copy">
+            © {year} {siteConfig.name}. Todos los derechos reservados.
+          </p>
+          <p className="footer-credits">
+            Diseño y desarrollo por {siteConfig.name}. Puedes usar este proyecto como
+            referencia con atribución visible y cambios sustanciales; no está permitido
+            republicarlo tal cual ni atribuirte su autoría.{' '}
+            <Link to="/aviso-legal">Licencia y aviso legal</Link>.
+          </p>
+        </div>
       </div>
     </footer>
   )

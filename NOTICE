@@ -1,0 +1,18 @@
+NorteDevs
+Copyright (c) 2026 NorteDevs (Jimmy D'Franco Velandia Orozco, Juan José Vera Arciniegas, William Camilo Igor Cely Urbina).
+
+This project is distributed under the terms of the LICENSE file.
+
+Third-party components
+----------------------
+This project includes third-party components that remain under their own
+licenses. This NOTICE does not modify or replace those licenses:
+
+- Inter and Oswald fonts, served through Google Fonts, are licensed under the
+  SIL Open Font License 1.1.
+- React, React DOM, React Router, Vite and other dependencies are distributed
+  under their respective licenses. See node_modules/<package>/LICENSE for the
+  full text of each one.
+
+The NorteDevs name, logo and brand assets are not covered by any third-party
+license and remain the property of their authors.

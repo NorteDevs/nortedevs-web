@@ -5,4 +5,7 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: '/nortedevs-web/',
   plugins: [react()],
+  build: {
+    sourcemap: false,
+  },
 })

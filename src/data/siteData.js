@@ -7,6 +7,7 @@ export const siteConfig = {
     "Hola NorteDevs, me gustaría cotizar un proyecto web o sistema a la medida para mi negocio.",
   githubOrgUrl: "https://github.com/NorteDevs",
   location: "Colombia",
+  siteUrl: "https://nortedevs.github.io/nortedevs-web",
 };
 
 export function getWhatsAppUrl(message = siteConfig.whatsappDefaultMessage) {
