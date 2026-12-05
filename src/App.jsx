@@ -1,7 +1,9 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout.jsx'
 import HomePage from './pages/HomePage.jsx'
-import ProjectDetailPage from './pages/ProjectDetailPage.jsx'
+
+const ProjectDetailPage = lazy(() => import('./pages/ProjectDetailPage.jsx'))
 
 function App() {
   return (
@@ -9,7 +11,20 @@ function App() {
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<HomePage />} />
-          <Route path="/proyecto/:slug" element={<ProjectDetailPage />} />
+          <Route
+            path="/proyecto/:slug"
+            element={
+              <Suspense
+                fallback={
+                  <div className="container section">
+                    <p>Cargando proyecto…</p>
+                  </div>
+                }
+              >
+                <ProjectDetailPage />
+              </Suspense>
+            }
+          />
         </Route>
       </Routes>
     </BrowserRouter>
