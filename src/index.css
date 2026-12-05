@@ -1,27 +1,248 @@
+/* ==========================================================================
+   NorteDevs · Paleta de marca y estilos globales
+   ========================================================================== */
+
 :root {
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
-  color-scheme: light dark;
-  color: #08060d;
-  background: #fff;
+  /* Claro (no es el modo por defecto) */
+  --bg: #F6F6F6;
+  --surface: #FFFFFF;
+  --text: #4A4A4A;
+  --heading: #0A0A0A;
+  --muted: #6B6B6B;
+  --border: #E0E0E0;
+  --red: #D9091A;
+  --red-text: #C40817;
+  --red-soft: #FDE3E5;
+  --red-soft-text: #A30612;
+  --nav-bg: #000000;
+  --nav-text: #FFFFFF;
+  --band-bg: #0A0A0A;
+  --band-text: #FFFFFF;
+  --band-muted: #B8B8B8;
+}
+
+:root[data-theme="dark"] {
+  /* Oscuro */
+  --bg: #0A0A0A;
+  --surface: #161616;
+  --text: #B8B8B8;
+  --heading: #FFFFFF;
+  --muted: #8A8A8A;
+  --border: #2A2A2A;
+  --red: #D9091A;
+  --red-text: #FF4650;
+  --red-soft: rgba(217, 9, 26, 0.2);
+  --red-soft-text: #FF6B73;
+  --nav-bg: #000000;
+  --nav-text: #FFFFFF;
+  --band-bg: #D9091A;
+  --band-text: #FFFFFF;
+  --band-muted: #FFE3E5;
+}
+
+/* Modo oscuro por defecto (respeta la preferencia del sistema) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A0A0A;
+    --surface: #161616;
+    --text: #B8B8B8;
+    --heading: #FFFFFF;
+    --muted: #8A8A8A;
+    --border: #2A2A2A;
+    --red-text: #FF4650;
+    --red-soft: rgba(217, 9, 26, 0.2);
+    --red-soft-text: #FF6B73;
+    --band-bg: #D9091A;
+    --band-text: #FFFFFF;
+    --band-muted: #FFE3E5;
+  }
+}
+
+/* Reset + base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color: #f3f4f6;
-    background: #16171d;
-  }
-}
-
-body {
-  margin: 0;
-  min-height: 100svh;
-}
-
 #root {
   min-height: 100svh;
-  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tipografía de marca */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo,
+.nav-link,
+button {
+  font-family: "Oswald", "Arial Narrow", Impact, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  color: var(--heading);
+  margin: 0 0 1rem 0;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  color: var(--heading);
+  margin: 0 0 1rem 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1.1;
+  color: var(--heading);
+  margin: 0 0 0.75rem 0;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Barra de marca bajo títulos de sección (detalle opcional) */
+.section-title-bar {
+  width: 48px;
+  height: 3px;
+  background: var(--red);
+  margin-bottom: 1rem;
+  border-radius: 1px;
+}
+
+/* Estilos base de componentes globales */
+.btn-primary {
+  background: var(--red);
+  color: #FFFFFF;
+  font-family: "Oswald", "Arial Narrow", Impact, sans-serif;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.btn-primary:hover {
+  background: var(--red-text);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--heading);
+  font-family: "Oswald", "Arial Narrow", Impact, sans-serif;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 150ms ease, color 150ms ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--red-text);
+  color: var(--red-text);
+}
+
+.badge {
+  display: inline-block;
+  background: var(--red-soft);
+  color: var(--red-soft-text);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+/* Tarjeta base */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: none;
+  transition: border-color 150ms ease;
+}
+
+.card:hover {
+  border-color: var(--red);
+}
+
+/* Franja de CTA */
+.cta-band {
+  background: var(--band-bg);
+  color: var(--band-text);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cta-band p {
+  color: var(--band-muted);
+  margin: 0 0 1.5rem 0;
+}
+
+/* Foco visible */
+*:focus-visible {
+  outline: 2px solid var(--red-text);
+  outline-offset: 2px;
+}
+
+/* Respeta preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
